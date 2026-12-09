@@ -2,7 +2,6 @@
 
 > End-to-end Data Analysis project analyzing **50,000+ orders** to uncover sales trends, profit drivers, and customer payment behavior using **Excel, MySQL & Power BI**.
 
-![Dashboard](e_commerce_sales_analysis.pdf)
 
 ## 📊 Key Insights
 
